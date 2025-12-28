@@ -1,0 +1,4 @@
+data/dataset/
+data/*.zip
+
+deploy/EfficientNetB3.h5
